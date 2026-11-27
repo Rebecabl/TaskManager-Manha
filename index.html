@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Laboratório de Engenharia de Software I - Turma da Noite</title>
+<title>Laboratório de Engenharia de Software I - Turma da Manhã</title>
 <style>
 
   :root {
@@ -1118,7 +1118,7 @@
   <!-- Cabecalho Institucional Academico -->
   <header class="institutional-header">
     <div class="inst-top-bar">
-      <span class="inst-semester" id="inst-badge">Turma da Noite</span>
+      <span class="inst-semester" id="inst-badge">Turma da Manhã</span>
     </div>
     <h1 class="inst-title">Laboratório de Engenharia de Software I</h1>
     <p class="inst-subtitle" id="inst-subtitle">
@@ -1142,7 +1142,7 @@
       UNIVERSIDADE ESTADUAL DA PARAÍBA (UEPB)
     </div>
     <div>
-      Laboratório de Engenharia de Software I · Turma da Noite
+      Laboratório de Engenharia de Software I · Turma da Manhã
     </div>
   </footer>
 </div>
@@ -1161,46 +1161,53 @@
 
 <script>
 // CONFIGURAÇÕES EXCLUSIVAS DA TURMA
-const TURMA_KEY = "noite";
-const TURMA_LABEL = "Turma da Noite";
-const STORAGE_PREFIX = "taskmanager_noite_";
+const TURMA_KEY = "manha";
+const TURMA_LABEL = "Turma da Manhã";
+const STORAGE_PREFIX = "taskmanager_manha_";
 
 // EQUIPES E PROJETOS ACADÊMICOS
 const TEAMS = {
   "E1": {
     "id": "E1",
-    "name": "Sertão Ágil",
-    "description": "Conecta trabalhadores autônomos e prestadores de serviços da região a oportunidades locais de trabalho.",
-    "po": "PO da Equipe E1",
-    "integrantes": "Equipe E1 - Turma da Noite"
+    "name": "ConectaPro",
+    "description": "Plataforma acessível para conectar pessoas em situação de vulnerabilidade e grupos desfavorecidos (PCDs, 1º emprego, baixa renda) a oportunidades de trabalho centralizadas.",
+    "po": "Alexander Gabriel da Silva Nascimento",
+    "integrantes": "Alexander Gabriel (PO), Erika Tainá (UX), Lorranny Keylla (UX), Lucas Medeiros (Requisitos), Marina Pereira (Qualidade e Doc), Zaqueu Dos Santos (Qualidade e Doc)",
+    "trello": "https://trello.com/b/MjDflejf/conectapro-backlog"
   },
   "E2": {
     "id": "E2",
-    "name": "DuckTrampos",
-    "description": "Aplicativo para contratação rápida e segura de serviços pontuais e freelancers na comunidade.",
-    "po": "PO da Equipe E2",
-    "integrantes": "Equipe E2 - Turma da Noite"
+    "name": "Veil",
+    "description": "Plataforma de recrutamento às cegas focada em mitigar vieses inconscientes e promover oportunidades equitativas no mercado de tecnologia, avaliando puramente competências técnicas e comportamentais.",
+    "po": "Jhulia Medeiros de Queiroz",
+    "integrantes": "Jhulia Medeiros (PO), Alessandro Viana (Requisitos e UX), Laryssa Albuquerque (Requisitos e UX), Bárbara Alves (Qualidade e Doc), Davi Argemiro (Qualidade e Doc), Rafaela Bezerra (Qualidade e Doc)",
+    "prototipo": "https://www.figma.com/design/4VmacdpoD7OVWSeBJb7Grf/Prototipo-Veil?node-id=0-1&t=qDH7iNMh0lc1fZKD-1",
+    "trello": "https://github.com/users/Jhuliamq/projects/2"
   },
   "E3": {
     "id": "E3",
-    "name": "VagaCerta",
-    "description": "Sistema para ajudar pequenas e médias empresas a divulgar vagas e selecionar candidatos.",
-    "po": "PO da Equipe E3",
-    "integrantes": "Equipe E3 - Turma da Noite"
+    "name": "ConnectLAB",
+    "description": "Conexão entre pessoas em início de carreira e empresas por meio de microexperiências profissionais orientadas (Labs práticos) com avaliação e feedback de competências.",
+    "po": "Luan Alves do Nascimento",
+    "integrantes": "Luan Alves (PO), Kayke Ryan (Requisitos e UX), Vilmar Gomes (Requisitos), Dinaldo do Nascimento (Qualidade e Doc), Luís Felipe Gonçalves (Qualidade e Doc)",
+    "prototipo": "https://www.figma.com/design/DacA0zF3Rop523hhsADxGu/ConnectLAB?node-id=0-1&t=ohF6ukAMWjYn8WTX-1",
+    "trello": "https://trello.com/invite/b/HbXtndXN/ATTI3e3d2b8d844b6dae48e31bacb02501213BAB9741/projeto-eng-software"
   },
   "E4": {
     "id": "E4",
-    "name": "Primeira Oportunidade",
-    "description": "Portal para ajudar jovens e estudantes a encontrar vagas de estágio e primeiro emprego.",
-    "po": "PO da Equipe E4",
-    "integrantes": "Equipe E4 - Turma da Noite"
+    "name": "Conecta Estágio Patos",
+    "description": "Conexão entre estudantes universitários de Patos-PB e oportunidades de estágio locais compatíveis com seu curso, suas habilidades e a disponibilidade de horário.",
+    "po": "Abdon Werner",
+    "integrantes": "Abdon Werner (PO), Gustavo Barbosa (Requisitos e UX), Filipe Medeiros (Requisitos e UX), Júlio César (Qualidade e Doc), Tarcísio Fontes (Qualidade e Doc)"
   },
   "E5": {
     "id": "E5",
-    "name": "StarTI",
-    "description": "Plataforma para conectar estudantes de tecnologia a projetos práticos e vagas de estágio.",
-    "po": "PO da Equipe E5",
-    "integrantes": "Equipe E5 - Turma da Noite"
+    "name": "ConectaCarreiras",
+    "description": "Tecnologia com situações simuladas do mercado de trabalho para autodescoberta de habilidades, identificação de pontos fortes e orientação vocacional de jovens.",
+    "po": "Marcos Gustavo de Andrade Ferreira",
+    "integrantes": "Marcos Gustavo (PO e Doc), Alef William (Requisitos e UX), Joel Feitosa (Requisitos e UX), Kayky Gomes (Qualidade e Doc)",
+    "prototipo": "https://v0.app/chat/q6iLHBNoZAt",
+    "trello": "https://trello.com/invite/b/6abc678f84667ab1c513d79b/ATTIa55538495667f07e358b32316ad8af6c12D2FB49/projeto-de-laboratorio-de-engenharia-de-software"
   }
 };
 
@@ -1210,13 +1217,13 @@ const DEFAULT_EXAMPLES = {
     {
       "code": "R1",
       "teamKey": "E1",
-      "risco": "Dificuldade para integrar a API de mapas e localização",
-      "causaConsequencia": "A equipe ainda não usou a biblioteca de mapas. Isso pode impedir a busca de serviços por proximidade.",
+      "risco": "Dificuldade na centralização e filtragem correta das vagas dispersas",
+      "causaConsequencia": "As oportunidades de emprego estão distribuídas em múltiplos canais informais. Pode dificultar a localização de vagas compatíveis com a realidade do candidato.",
       "probabilidade": "50%",
       "impacto": "Alto",
       "nivel": "Alto",
-      "resposta": "Testar a API logo na primeira semana e tirar dúvidas com a documentação oficial.",
-      "responsavel": "Desenvolvedor Front-end",
+      "resposta": "Definir campos padronizados para curso, habilidades e localização, e validar os filtros prioritários logo no primeiro ciclo.",
+      "responsavel": "Lucas Medeiros (Requisitos)",
       "isExample": true,
       "createdAt": "2026-11-25T10:00:00Z"
     }
@@ -1225,13 +1232,52 @@ const DEFAULT_EXAMPLES = {
     {
       "code": "R1",
       "teamKey": "E2",
-      "risco": "Problemas na criação do login e níveis de acesso",
-      "causaConsequencia": "Pouca experiência com autenticação de usuários. Pode deixar o sistema vulnerável ou atrasar as telas principais.",
-      "probabilidade": "70%",
-      "impacto": "Alto",
+      "risco": "Vazamento acidental de dados sensíveis na triagem às cegas",
+      "causaConsequencia": "Nome, e-mail, foto ou dados de identificação aparecendo na tela ou resposta da triagem às cegas, quebrando a proposta de anonimato do processo.",
+      "probabilidade": "50%",
+      "impacto": "Muito Alto",
       "nivel": "Alto",
-      "resposta": "Escolher uma biblioteca pronta de login e implementar essa parte primeiro.",
-      "responsavel": "Desenvolvedor Back-end",
+      "resposta": "Separar claramente os dados privados da conta dos dados públicos da triagem e testar o retorno das rotas/telas antes de fechar cada tarefa.",
+      "responsavel": "Jhulia Medeiros (PO) e QA",
+      "isExample": true,
+      "createdAt": "2026-11-25T10:00:00Z"
+    },
+    {
+      "code": "R2",
+      "teamKey": "E2",
+      "risco": "Inconsistência no cálculo de compatibilidade por falta de padronização nas habilidades",
+      "causaConsequencia": "Escrita não padronizada de habilidades (ex: Node, NodeJS, Node.js) prejudicando o cruzamento de compatibilidade entre candidato e vaga.",
+      "probabilidade": "70%",
+      "impacto": "Moderado",
+      "nivel": "Médio",
+      "resposta": "Implementar catálogo controlado de skills com autocomplete e normalização de sinônimos no backend antes do matchmaking.",
+      "responsavel": "Alessandro Viana (Requisitos e UX)",
+      "isExample": true,
+      "createdAt": "2026-11-25T10:00:00Z"
+    },
+    {
+      "code": "R3",
+      "teamKey": "E2",
+      "risco": "Quebra de anonimato por inferência indireta em campos de texto livre",
+      "causaConsequencia": "Candidatos citando nomes de empresas, projetos ou faculdades nas descrições de experiência.",
+      "probabilidade": "70%",
+      "impacto": "Muito Alto",
+      "nivel": "Alto",
+      "resposta": "Estruturar o perfil prioritariamente por tags padronizadas de hard/soft skills e aplicar sanitização nos campos descritivos.",
+      "responsavel": "Bárbara Alves e Davi Argemiro (QA)",
+      "isExample": true,
+      "createdAt": "2026-11-25T10:00:00Z"
+    },
+    {
+      "code": "R4",
+      "teamKey": "E2",
+      "risco": "Análise de linguagem excludente genérica ou com falsos positivos",
+      "causaConsequencia": "Errar sugestões de termos capacitistas, etaristas ou de gênero nas descrições de vagas cadastradas pelas empresas.",
+      "probabilidade": "50%",
+      "impacto": "Moderado",
+      "nivel": "Médio",
+      "resposta": "Começar com lista objetiva de termos mais comuns em português para apoiar a revisão humana do recrutador.",
+      "responsavel": "Laryssa Albuquerque e Rafaela Bezerra",
       "isExample": true,
       "createdAt": "2026-11-25T10:00:00Z"
     }
@@ -1240,13 +1286,13 @@ const DEFAULT_EXAMPLES = {
     {
       "code": "R1",
       "teamKey": "E3",
-      "risco": "Dúvidas na modelagem do banco de dados das vagas",
-      "causaConsequencia": "Incerteza em como relacionar candidatos, empresas e vagas. Pode gerar retrabalho nas tabelas do banco.",
+      "risco": "Empresas cadastrarem Labs com duração ou exigências desproporcionais",
+      "causaConsequencia": "Falta de limitação clara no escopo dos desafios práticos pode desvirtuar a proposta pedagógica e sobrecarregar os estudantes.",
       "probabilidade": "50%",
-      "impacto": "Moderado",
-      "nivel": "Médio",
-      "resposta": "Revisar o diagrama do banco com a professora antes de começar a criar as tabelas.",
-      "responsavel": "Responsável pelo Banco",
+      "impacto": "Alto",
+      "nivel": "Alto",
+      "resposta": "Limitar o tempo de duração e exigir objetivos e entregas bem definidos no formulário de criação de Labs.",
+      "responsavel": "Kayke Ryan (Requisitos e UX)",
       "isExample": true,
       "createdAt": "2026-11-25T10:00:00Z"
     }
@@ -1255,13 +1301,13 @@ const DEFAULT_EXAMPLES = {
     {
       "code": "R1",
       "teamKey": "E4",
-      "risco": "Telas e formulários desconfigurados no celular",
-      "causaConsequencia": "Formulários de cadastro longos podem ficar ruins de preencher em telas pequenas de celular.",
+      "risco": "Incompatibilidade entre horários das vagas e turnos de aulas dos estudantes",
+      "causaConsequencia": "Ausência de informação clara sobre turnos de trabalho pode levar a candidaturas inviáveis e desistência precoce dos universitários.",
       "probabilidade": "70%",
-      "impacto": "Baixo",
-      "nivel": "Médio",
-      "resposta": "Desenvolver pensando primeiro na tela do celular e usar componentes prontos de interface.",
-      "responsavel": "Desenvolvedor Front-end",
+      "impacto": "Alto",
+      "nivel": "Alto",
+      "resposta": "Tornar obrigatória a indicação de horário/turno no cadastro da vaga e no perfil do estudante para permitir filtragem direta.",
+      "responsavel": "Gustavo Barbosa e Filipe Medeiros (Requisitos e UX)",
       "isExample": true,
       "createdAt": "2026-11-25T10:00:00Z"
     }
@@ -1270,13 +1316,13 @@ const DEFAULT_EXAMPLES = {
     {
       "code": "R1",
       "teamKey": "E5",
-      "risco": "Baixa adesão inicial de empresas parceiras com vagas de tecnologia",
-      "causaConsequencia": "Estudantes não encontrarem projetos práticos suficientes cadastrados na plataforma.",
+      "risco": "Usuários confundirem catálogo de orientação vocacional com painel de vagas imediatas",
+      "causaConsequencia": "Nomenclatura ambígua na interface pode gerar frustração no estudante que procura contratação direta em vez de simulação prática.",
       "probabilidade": "50%",
-      "impacto": "Alto",
-      "nivel": "Alto",
-      "resposta": "Cadastrar projetos pilotos da própria universidade e parcerias acadêmicas antes do lançamento.",
-      "responsavel": "Product Owner",
+      "impacto": "Moderado",
+      "nivel": "Médio",
+      "resposta": "Ajustar o nome da seção para 'Catálogo de Carreiras / Trilhas' e esclarecer no topo da tela o objetivo didático de autoavaliação.",
+      "responsavel": "Alef William e Joel Feitosa (Requisitos e UX)",
       "isExample": true,
       "createdAt": "2026-11-25T10:00:00Z"
     }
@@ -1296,7 +1342,7 @@ const MATRIX_LEVELS = {
 };
 
 // DONO E REPOSITÓRIO NO GITHUB
-const REPO_INFO = { owner: "Rebecabl", repo: "TaskManager" };
+const REPO_INFO = { owner: "Rebecabl", repo: "TaskManager-Manha" };
 
 // PARSER DE ISSUES DO GITHUB
 function parseIssueBody(bodyText) {
