@@ -1,8 +1,20 @@
 {
   "repository": "uepb-es-projetos/TaskManager-Manha",
-  "updatedAt": "2026-12-01T20:04:36.190Z",
-  "total": 5,
+  "updatedAt": "2026-12-01T20:06:26.848Z",
+  "total": 6,
   "issues": [
+    {
+      "number": 6,
+      "title": "[E5] Representatividade da amostra de validação",
+      "body": "### Equipe\n\nE5\n\n### Risco (O que pode dar errado)\n\nRepresentatividade limitada da amostra usada na validação.\n\n### Causa e consequência\n\nO questionário teve 8 respostas e o teste de protótipo teve 4 participantes, todos estudantes da UEPB. Por isso, os resultados podem não representar todo o público de Patos-PB.\n\n### Probabilidade (Chance de acontecer)\n\n70%\n\n### Impacto (Gravidade para o projeto)\n\nModerado\n\n### Justificativa da escolha\n\nA amostra é pequena e foi reunida por conveniência, o que limita a generalização dos resultados . Isso pode exigir ajustes nos requisitos e no protótipo, sem inviabilizar o projeto.\n\n### Ação preventiva / Resposta ao risco\n\nDeclarar a limitação na documentação e, se houver tempo, ampliar a validação com mais 5 a 8 participantes, incluindo alunos do ensino médio e técnico.\n\n### Responsável pelo acompanhamento\n\nJoel Feitosa (Requisitos e UX)",
+      "html_url": "https://github.com/uepb-es-projetos/TaskManager-Manha/issues/6",
+      "created_at": "2026-12-01T20:06:12Z",
+      "updated_at": "2026-12-01T20:06:12Z",
+      "user": {
+        "login": "mgustavodev"
+      },
+      "labels": []
+    },
     {
       "number": 5,
       "title": "[E5] Qualidade das recomendações de carreira",
