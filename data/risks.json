@@ -1,8 +1,20 @@
 {
   "repository": "uepb-es-projetos/TaskManager-Manha",
-  "updatedAt": "2026-12-01T19:58:34.323Z",
-  "total": 4,
+  "updatedAt": "2026-12-01T20:04:36.190Z",
+  "total": 5,
   "issues": [
+    {
+      "number": 5,
+      "title": "[E5] Qualidade das recomendações de carreira",
+      "body": "### Equipe\n\nE5\n\n### Risco (O que pode dar errado)\n\nQualidade e precisão das recomendações de carreira geradas pelo sistema.\n\n### Causa e consequência\n\nNo início haverá poucos cenários e a base de análise será simples. As sugestões podem ficar genéricas e o usuário pode confiar demais em resultados ainda pouco refinados.\n\n### Probabilidade (Chance de acontecer)\n\n50%\n\n### Impacto (Gravidade para o projeto)\n\nModerado\n\n### Justificativa da escolha\n\nA equipe ainda está definindo como transformar decisões em indicações de carreira, e haverá poucos cenários na primeira versão. O problema gera retrabalho na função de recomendação, mas não impede o sistema de funcionar.\n\n### Ação preventiva / Resposta ao risco\n\nIncluir aviso de que o resultado é uma orientação e não um diagnóstico, validar os resultados com 2 ou 3 usuários e, se possível, consultar o curso de Psicologia ou um núcleo de carreiras da universidade.\n\n### Responsável pelo acompanhamento\n\nAlef William (Requisitos e UX)",
+      "html_url": "https://github.com/uepb-es-projetos/TaskManager-Manha/issues/5",
+      "created_at": "2026-12-01T20:04:19Z",
+      "updated_at": "2026-12-01T20:04:19Z",
+      "user": {
+        "login": "mgustavodev"
+      },
+      "labels": []
+    },
     {
       "number": 4,
       "title": "[E5] Vazamento ou acesso indevido a dados pessoais",
