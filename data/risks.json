@@ -1,15 +1,15 @@
 {
   "repository": "uepb-es-projetos/TaskManager-Manha",
-  "updatedAt": "2026-12-01T19:47:59.778Z",
+  "updatedAt": "2026-12-01T19:51:06.220Z",
   "total": 2,
   "issues": [
     {
       "number": 2,
       "title": "[E5] Curva de aprendizado das tecnologias de back-end e banco de dados",
-      "body": "### Equipe\n\nE5\n\n### Risco (O que pode dar errado)\n\nCurva de aprendizado das tecnologias necessárias para transformar o protótipo em sistema funcional\n\n### Causa e consequência\n\nO protótipo foi gerado em ferramenta pronta (v0), e a parte de back-end, banco de dados e autenticação ainda será estudada e implementada. Se o aprendizado levar mais tempo que o previsto, o sistema pode ficar só com as telas.\n\n### Probabilidade (Chance de acontecer)\n\n70%\n\n### Impacto (Gravidade para o projeto)\n\nAlto\n\n### Justificativa da escolha\n\nEssas tecnologias ainda são novas para o grupo e dependem de estudo durante o desenvolvimento (70%). Isso pode comprometer a entrega de um sistema funcional (Alto).\n\n### Ação preventiva / Resposta ao risco\n\nPriorizar um fluxo completo mínimo (perfil, uma simulação e relatório), estudar a tecnologia em conjunto e cortar itens de menor prioridade (BL05 e BL06) se faltar prazo.\n\n### Responsável pelo acompanhamento\n\nMarcos Gustavo (PO)",
+      "body": "### Equipe\n\nE5\n\n### Risco (O que pode dar errado)\n\nCurva de aprendizado das tecnologias necessárias para transformar o protótipo em sistema funcional\n\n### Causa e consequência\n\nO protótipo foi gerado em ferramenta pronta (v0), e a parte de back-end, banco de dados e autenticação ainda será estudada e implementada. Se o aprendizado levar mais tempo que o previsto, o sistema pode ficar só com as telas.\n\n### Probabilidade (Chance de acontecer)\n\n70%\n\n### Impacto (Gravidade para o projeto)\n\nModerado\n\n### Justificativa da escolha\n\nEssas tecnologias ainda são novas para o grupo e dependem de estudo durante o desenvolvimento (70%). Isso pode comprometer a entrega de um sistema funcional (Alto).\n\n### Ação preventiva / Resposta ao risco\n\nPriorizar um fluxo completo mínimo (perfil, uma simulação e relatório), estudar a tecnologia em conjunto e cortar itens de menor prioridade (BL05 e BL06) se faltar prazo.\n\n### Responsável pelo acompanhamento\n\nMarcos Gustavo (PO)",
       "html_url": "https://github.com/uepb-es-projetos/TaskManager-Manha/issues/2",
       "created_at": "2026-12-01T19:47:39Z",
-      "updated_at": "2026-12-01T19:47:39Z",
+      "updated_at": "2026-12-01T19:50:47Z",
       "user": {
         "login": "mgustavodev"
       },
