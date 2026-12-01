@@ -1,8 +1,20 @@
 {
   "repository": "uepb-es-projetos/TaskManager-Manha",
-  "updatedAt": "2026-12-01T19:55:46.039Z",
-  "total": 3,
+  "updatedAt": "2026-12-01T19:58:34.323Z",
+  "total": 4,
   "issues": [
+    {
+      "number": 4,
+      "title": "[E5] Vazamento ou acesso indevido a dados pessoais",
+      "body": "### Equipe\n\nE5\n\n### Risco (O que pode dar errado)\n\nVazamento ou acesso indevido a dados pessoais dos usuários.\n\n### Causa e consequência\n\nSenhas e dados de perfil guardados sem criptografia ou sem controle de acesso podem ser expostos. Isso compromete a confiança dos usuários e o requisito de proteção de dados (RNF02).\n\n### Probabilidade (Chance de acontecer)\n\n30%\n\n### Impacto (Gravidade para o projeto)\n\nMuito Alto\n\n### Justificativa da escolha\n\nPodem surgir dúvidas sobre segurança, mas existem soluções prontas de login que a equipe pode usar. Se houver vazamento, o sistema perde a credibilidade e a entrega fica inviável.\n\n### Ação preventiva / Resposta ao risco\n\nUsar um serviço de autenticação pronto, guardar senhas com hash, coletar apenas os dados necessários e incluir um aviso de privacidade.\n\n### Responsável pelo acompanhamento\n\nKayky Gomes (Qualidade e Documentação)",
+      "html_url": "https://github.com/uepb-es-projetos/TaskManager-Manha/issues/4",
+      "created_at": "2026-12-01T19:58:16Z",
+      "updated_at": "2026-12-01T19:58:16Z",
+      "user": {
+        "login": "mgustavodev"
+      },
+      "labels": []
+    },
     {
       "number": 3,
       "title": "[E5] Conciliação de prazos com a carga de outras disciplinas",
