@@ -1097,12 +1097,12 @@ const DEFAULT_EXAMPLES = {
     {
       "code": "EX1",
       "teamKey": "E1",
-      "risco": "Formulário de cadastro longo demais fazendo o usuário desistir ou preencher errado",
-      "causaConsequencia": "Pedir muitos dados em uma única tela dificulta o uso no celular por quem busca o primeiro emprego.",
+      "risco": "Dificuldade técnica para implementar acessibilidade em todas as telas dentro do prazo disponível",
+      "causaConsequencia": "A equipe pode subestimar o tempo necessário para adaptar formulários e navegação acessível na stack escolhida, atrasando o restante do sistema.",
       "probabilidade": "50%",
       "impacto": "Moderado",
       "nivel": "Médio",
-      "resposta": "Dividir o cadastro em passos simples, deixar só os campos essenciais obrigatórios e testar com colegas da turma.",
+      "resposta": "Priorizar acessibilidade essencial (contraste, rótulos claros e cadastro simples) nas telas prioritárias usando componentes padronizados.",
       "responsavel": "Erika Tainá e Lorranny Keylla (UX)",
       "isExample": true
     }
@@ -1111,12 +1111,12 @@ const DEFAULT_EXAMPLES = {
     {
       "code": "EX1",
       "teamKey": "E2",
-      "risco": "Nome ou e-mail do candidato aparecer por engano na tela de análise da vaga",
-      "causaConsequencia": "Se a consulta ao banco retornar todos os dados do usuário para o front-end, o processo deixa de ocultar a identidade na triagem.",
-      "probabilidade": "50%",
+      "risco": "Complexidade das regras de triagem às cegas comprometer a entrega do fluxo básico de candidatura",
+      "causaConsequencia": "Tentar automatizar filtros avançados logo na primeira versão consome tempo crítico de desenvolvimento e testes da equipe.",
+      "probabilidade": "70%",
       "impacto": "Alto",
       "nivel": "Alto",
-      "resposta": "Revisar o retorno da listagem de candidatos para enviar apenas habilidades e código anônimo na etapa inicial.",
+      "resposta": "Garantir primeiro o fluxo essencial funcional (ocultar identificação na lista de triagem) e deixar automações avançadas como prioridade secundária.",
       "responsavel": "Jhulia Medeiros (PO) e Bárbara Alves (QA)",
       "isExample": true
     }
@@ -1125,13 +1125,13 @@ const DEFAULT_EXAMPLES = {
     {
       "code": "EX1",
       "teamKey": "E3",
-      "risco": "Atraso no desenvolvimento por acúmulo de entregas e provas de outras disciplinas",
-      "causaConsequencia": "Em semanas de prova, o ritmo de commits cai e tarefas maiores (como o cadastro e avaliação dos Labs) ficam incompletas.",
+      "risco": "Acúmulo de funcionalidades (criação de Labs, acompanhamento e feedback) estourar o prazo do semestre",
+      "causaConsequencia": "Com tempo limitado e demandas de outras disciplinas, não priorizar o núcleo do sistema impede de entregar uma versão funcional completa.",
       "probabilidade": "70%",
       "impacto": "Alto",
       "nivel": "Alto",
-      "resposta": "Quebrar as tarefas em partes menores e priorizar o básico funcionando (cadastro e inscrição no Lab) antes de recursos extras.",
-      "responsavel": "Luan Alves (PO) e equipe",
+      "resposta": "Definir como entrega mínima empresa publicar Lab + estudante se inscrever, deixando relatórios e feedback detalhado para a etapa final.",
+      "responsavel": "Luan Alves (PO) e Dinaldo do Nascimento (Qualidade)",
       "isExample": true
     }
   ],
@@ -1139,13 +1139,13 @@ const DEFAULT_EXAMPLES = {
     {
       "code": "EX1",
       "teamKey": "E4",
-      "risco": "Filtros de busca por curso e turno não retornarem vagas por diferença de escrita no banco",
-      "causaConsequencia": "Divergência entre o texto salvo na vaga e o valor do filtro (ex: \"Manhã\" e \"manha\") faz a busca mostrar lista vazia.",
+      "risco": "Falta de alinhamento técnico entre integrantes sobre os campos de curso, turno e habilidades das vagas",
+      "causaConsequencia": "Sem decisão conjunta entre quem faz o back-end e o front-end, os filtros por horário e curso falham e geram retrabalho perto da entrega.",
       "probabilidade": "50%",
       "impacto": "Moderado",
       "nivel": "Médio",
-      "resposta": "Usar opções fixas (select/dropdown) tanto no cadastro quanto no filtro de curso e turno.",
-      "responsavel": "Gustavo Barbosa e Filipe Medeiros (UX)",
+      "resposta": "Definir os campos obrigatórios e opções fixas de curso e turno logo no planejamento e validar a API junto com as telas.",
+      "responsavel": "Abdon Werner (PO) e Gustavo Barbosa (Requisitos)",
       "isExample": true
     }
   ],
@@ -1153,13 +1153,13 @@ const DEFAULT_EXAMPLES = {
     {
       "code": "EX1",
       "teamKey": "E5",
-      "risco": "Dificuldade para ligar o resultado do questionário vocacional às trilhas sugeridas",
-      "causaConsequencia": "Se a regra de pontuação ficar complicada demais, o grupo pode atrasar a entrega ou gerar resultados confusos.",
+      "risco": "Gasto excessivo de tempo criando conteúdo do simulador vocacional em vez de fechar o sistema funcional",
+      "causaConsequencia": "A equipe pode atrasar o desenvolvimento das telas e do banco tentando montar muitos cenários detalhados logo no começo.",
       "probabilidade": "50%",
-      "impacto": "Moderado",
-      "nivel": "Médio",
-      "resposta": "Começar com uma regra simples de pontuação por área de interesse e validar com exemplos de teste manuais.",
-      "responsavel": "Marcos Gustavo (PO) e Kayky Gomes (QA)",
+      "impacto": "Alto",
+      "nivel": "Alto",
+      "resposta": "Implementar e testar o fluxo completo do questionário com poucas trilhas iniciais, ampliando o conteúdo apenas se houver prazo.",
+      "responsavel": "Marcos Gustavo (PO) e Alef William (Requisitos)",
       "isExample": true
     }
   ]
