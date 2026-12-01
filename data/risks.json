@@ -1,8 +1,20 @@
 {
   "repository": "uepb-es-projetos/TaskManager-Manha",
-  "updatedAt": "2026-12-01T20:06:26.848Z",
-  "total": 6,
+  "updatedAt": "2026-12-01T20:11:21.377Z",
+  "total": 7,
   "issues": [
+    {
+      "number": 7,
+      "title": "[E5] Cenários de simulação insuficientes ou pouco variados",
+      "body": "### Equipe\n\nE5\n\n### Risco (O que pode dar errado)\n\nQuantidade e variedade insuficiente de cenários nas simulações.\n\n### Causa e consequência\n\nCriar cenários realistas e regionalizados (comércio, logística, tecnologia) exige tempo de pesquisa e escrita. Com poucos cenários, a análise de habilidades fica limitada e o usuário repete as mesmas situações.\n\n### Probabilidade (Chance de acontecer)\n\n90%\n\n### Impacto (Gravidade para o projeto)\n\nBaixo\n\n### Justificativa da escolha\n\nCom prazo curto e uma equipe pequena, é quase certo que a primeira versão terá poucos cenários. Isso afeta o conteúdo, mas o fluxo principal do sistema continua funcionando e novos cenários podem ser acrescentados depois.\n\n### Ação preventiva / Resposta ao risco\n\nComeçar com 3 a 4 cenários bem feitos (um por área), usar um modelo padrão para escrever novos cenários e ampliar o conteúdo só se houver prazo.\n\n### Responsável pelo acompanhamento\n\nAlef William e Joel Feitosa (Requisitos e UX)",
+      "html_url": "https://github.com/uepb-es-projetos/TaskManager-Manha/issues/7",
+      "created_at": "2026-12-01T20:11:05Z",
+      "updated_at": "2026-12-01T20:11:05Z",
+      "user": {
+        "login": "mgustavodev"
+      },
+      "labels": []
+    },
     {
       "number": 6,
       "title": "[E5] Representatividade da amostra de validação",
