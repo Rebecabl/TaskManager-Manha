@@ -1,8 +1,20 @@
 {
   "repository": "uepb-es-projetos/TaskManager-Manha",
-  "updatedAt": "2026-12-01T20:12:56.512Z",
-  "total": 8,
+  "updatedAt": "2026-12-01T20:14:12.353Z",
+  "total": 9,
   "issues": [
+    {
+      "number": 9,
+      "title": "[E5] Expectativa errada do usuário sobre o produto",
+      "body": "### Equipe\n\nE5\n\n### Risco (O que pode dar errado)\n\nExpectativa errada do usuário sobre o produto.\n\n### Causa e consequência\n\nO nome \"Catálogo de Vagas\" levou um participante a esperar vagas de emprego, o que causou uma frustração temporária.\n\n### Probabilidade (Chance de acontecer)\n\n10%\n\n### Impacto (Gravidade para o projeto)\n\nMuito Baixo\n\n### Justificativa da escolha\n\nO problema já foi identificado no teste e a solução está definida, então a chance de continuar é mínima . Basta trocar o nome de uma seção, um ajuste cosmético e rápido, sem atrasos .\n\n### Ação preventiva / Resposta ao risco\n\nRenomear a seção para \"Catálogo de Carreiras\" ou \"Trilhas Profissionais\", como decidido na validação, e deixar claro o objetivo na tela inicial.\n\n### Responsável pelo acompanhamento\n\nAlef William (Requisitos e UX)",
+      "html_url": "https://github.com/uepb-es-projetos/TaskManager-Manha/issues/9",
+      "created_at": "2026-12-01T20:13:55Z",
+      "updated_at": "2026-12-01T20:13:55Z",
+      "user": {
+        "login": "mgustavodev"
+      },
+      "labels": []
+    },
     {
       "number": 8,
       "title": "[E5] Dependência de ferramentas externas (v0, Trello, Forms)",
