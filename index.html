@@ -1095,116 +1095,72 @@ const TEAMS = {
 const DEFAULT_EXAMPLES = {
   "E1": [
     {
-      "code": "R1",
+      "code": "EX1",
       "teamKey": "E1",
-      "risco": "Dificuldade na centralização e filtragem correta das vagas dispersas",
-      "causaConsequencia": "As oportunidades de emprego estão distribuídas em múltiplos canais informais. Pode dificultar a localização de vagas compatíveis com a realidade do candidato.",
+      "risco": "Formulário de cadastro longo demais fazendo o usuário desistir ou preencher errado",
+      "causaConsequencia": "Pedir muitos dados em uma única tela dificulta o uso no celular por quem busca o primeiro emprego.",
       "probabilidade": "50%",
-      "impacto": "Alto",
-      "nivel": "Alto",
-      "resposta": "Definir campos padronizados para curso, habilidades e localização, e validar os filtros prioritários logo no primeiro ciclo.",
-      "responsavel": "Lucas Medeiros (Requisitos)",
-      "isExample": true,
-      "createdAt": "2026-11-25T10:00:00Z"
+      "impacto": "Moderado",
+      "nivel": "Médio",
+      "resposta": "Dividir o cadastro em passos simples, deixar só os campos essenciais obrigatórios e testar com colegas da turma.",
+      "responsavel": "Erika Tainá e Lorranny Keylla (UX)",
+      "isExample": true
     }
   ],
   "E2": [
     {
-      "code": "R1",
+      "code": "EX1",
       "teamKey": "E2",
-      "risco": "Vazamento acidental de dados sensíveis na triagem às cegas",
-      "causaConsequencia": "Nome, e-mail, foto ou dados de identificação aparecendo na tela ou resposta da triagem às cegas, quebrando a proposta de anonimato do processo.",
+      "risco": "Nome ou e-mail do candidato aparecer por engano na tela de análise da vaga",
+      "causaConsequencia": "Se a consulta ao banco retornar todos os dados do usuário para o front-end, o processo deixa de ocultar a identidade na triagem.",
       "probabilidade": "50%",
-      "impacto": "Muito Alto",
+      "impacto": "Alto",
       "nivel": "Alto",
-      "resposta": "Separar claramente os dados privados da conta dos dados públicos da triagem e testar o retorno das rotas/telas antes de fechar cada tarefa.",
-      "responsavel": "Jhulia Medeiros (PO) e QA",
-      "isExample": true,
-      "createdAt": "2026-11-25T10:00:00Z"
-    },
-    {
-      "code": "R2",
-      "teamKey": "E2",
-      "risco": "Inconsistência no cálculo de compatibilidade por falta de padronização nas habilidades",
-      "causaConsequencia": "Escrita não padronizada de habilidades (ex: Node, NodeJS, Node.js) prejudicando o cruzamento de compatibilidade entre candidato e vaga.",
-      "probabilidade": "70%",
-      "impacto": "Moderado",
-      "nivel": "Médio",
-      "resposta": "Implementar catálogo controlado de skills com autocomplete e normalização de sinônimos no backend antes do matchmaking.",
-      "responsavel": "Alessandro Viana (Requisitos e UX)",
-      "isExample": true,
-      "createdAt": "2026-11-25T10:00:00Z"
-    },
-    {
-      "code": "R3",
-      "teamKey": "E2",
-      "risco": "Quebra de anonimato por inferência indireta em campos de texto livre",
-      "causaConsequencia": "Candidatos citando nomes de empresas, projetos ou faculdades nas descrições de experiência.",
-      "probabilidade": "70%",
-      "impacto": "Muito Alto",
-      "nivel": "Alto",
-      "resposta": "Estruturar o perfil prioritariamente por tags padronizadas de hard/soft skills e aplicar sanitização nos campos descritivos.",
-      "responsavel": "Bárbara Alves e Davi Argemiro (QA)",
-      "isExample": true,
-      "createdAt": "2026-11-25T10:00:00Z"
-    },
-    {
-      "code": "R4",
-      "teamKey": "E2",
-      "risco": "Análise de linguagem excludente genérica ou com falsos positivos",
-      "causaConsequencia": "Errar sugestões de termos capacitistas, etaristas ou de gênero nas descrições de vagas cadastradas pelas empresas.",
-      "probabilidade": "50%",
-      "impacto": "Moderado",
-      "nivel": "Médio",
-      "resposta": "Começar com lista objetiva de termos mais comuns em português para apoiar a revisão humana do recrutador.",
-      "responsavel": "Laryssa Albuquerque e Rafaela Bezerra",
-      "isExample": true,
-      "createdAt": "2026-11-25T10:00:00Z"
+      "resposta": "Revisar o retorno da listagem de candidatos para enviar apenas habilidades e código anônimo na etapa inicial.",
+      "responsavel": "Jhulia Medeiros (PO) e Bárbara Alves (QA)",
+      "isExample": true
     }
   ],
   "E3": [
     {
-      "code": "R1",
+      "code": "EX1",
       "teamKey": "E3",
-      "risco": "Empresas cadastrarem Labs com duração ou exigências desproporcionais",
-      "causaConsequencia": "Falta de limitação clara no escopo dos desafios práticos pode desvirtuar a proposta pedagógica e sobrecarregar os estudantes.",
-      "probabilidade": "50%",
+      "risco": "Atraso no desenvolvimento por acúmulo de entregas e provas de outras disciplinas",
+      "causaConsequencia": "Em semanas de prova, o ritmo de commits cai e tarefas maiores (como o cadastro e avaliação dos Labs) ficam incompletas.",
+      "probabilidade": "70%",
       "impacto": "Alto",
       "nivel": "Alto",
-      "resposta": "Limitar o tempo de duração e exigir objetivos e entregas bem definidos no formulário de criação de Labs.",
-      "responsavel": "Kayke Ryan (Requisitos e UX)",
-      "isExample": true,
-      "createdAt": "2026-11-25T10:00:00Z"
+      "resposta": "Quebrar as tarefas em partes menores e priorizar o básico funcionando (cadastro e inscrição no Lab) antes de recursos extras.",
+      "responsavel": "Luan Alves (PO) e equipe",
+      "isExample": true
     }
   ],
   "E4": [
     {
-      "code": "R1",
+      "code": "EX1",
       "teamKey": "E4",
-      "risco": "Incompatibilidade entre horários das vagas e turnos de aulas dos estudantes",
-      "causaConsequencia": "Ausência de informação clara sobre turnos de trabalho pode levar a candidaturas inviáveis e desistência precoce dos universitários.",
-      "probabilidade": "70%",
-      "impacto": "Alto",
-      "nivel": "Alto",
-      "resposta": "Tornar obrigatória a indicação de horário/turno no cadastro da vaga e no perfil do estudante para permitir filtragem direta.",
-      "responsavel": "Gustavo Barbosa e Filipe Medeiros (Requisitos e UX)",
-      "isExample": true,
-      "createdAt": "2026-11-25T10:00:00Z"
+      "risco": "Filtros de busca por curso e turno não retornarem vagas por diferença de escrita no banco",
+      "causaConsequencia": "Divergência entre o texto salvo na vaga e o valor do filtro (ex: \"Manhã\" e \"manha\") faz a busca mostrar lista vazia.",
+      "probabilidade": "50%",
+      "impacto": "Moderado",
+      "nivel": "Médio",
+      "resposta": "Usar opções fixas (select/dropdown) tanto no cadastro quanto no filtro de curso e turno.",
+      "responsavel": "Gustavo Barbosa e Filipe Medeiros (UX)",
+      "isExample": true
     }
   ],
   "E5": [
     {
-      "code": "R1",
+      "code": "EX1",
       "teamKey": "E5",
-      "risco": "Usuários confundirem catálogo de orientação vocacional com painel de vagas imediatas",
-      "causaConsequencia": "Nomenclatura ambígua na interface pode gerar frustração no estudante que procura contratação direta em vez de simulação prática.",
+      "risco": "Dificuldade para ligar o resultado do questionário vocacional às trilhas sugeridas",
+      "causaConsequencia": "Se a regra de pontuação ficar complicada demais, o grupo pode atrasar a entrega ou gerar resultados confusos.",
       "probabilidade": "50%",
       "impacto": "Moderado",
       "nivel": "Médio",
-      "resposta": "Ajustar o nome da seção para 'Catálogo de Carreiras / Trilhas' e esclarecer no topo da tela o objetivo didático de autoavaliação.",
-      "responsavel": "Alef William e Joel Feitosa (Requisitos e UX)",
-      "isExample": true,
-      "createdAt": "2026-11-25T10:00:00Z"
+      "resposta": "Começar com uma regra simples de pontuação por área de interesse e validar com exemplos de teste manuais.",
+      "responsavel": "Marcos Gustavo (PO) e Kayky Gomes (QA)",
+      "isExample": true
     }
   ]
 };
