@@ -1,8 +1,20 @@
 {
   "repository": "uepb-es-projetos/TaskManager-Manha",
-  "updatedAt": "2026-12-01T20:11:21.377Z",
-  "total": 7,
+  "updatedAt": "2026-12-01T20:12:56.512Z",
+  "total": 8,
   "issues": [
+    {
+      "number": 8,
+      "title": "[E5] Dependência de ferramentas externas (v0, Trello, Forms)",
+      "body": "### Equipe\n\nE5\n\n### Risco (O que pode dar errado)\n\nDependência de ferramentas externas (v0/Vercel, Trello e Google Forms).\n\n### Causa e consequência\n\nO projeto depende de serviços de terceiros. Mudança de plano, limite de uso ou perda de acesso pode tirar o protótipo ou o quadro do ar temporariamente.\n\n### Probabilidade (Chance de acontecer)\n\n30%\n\n### Impacto (Gravidade para o projeto)\n\nBaixo\n\n### Justificativa da escolha\n\nSão ferramentas conhecidas e estáveis, mas podem ter limites de uso ou instabilidades pontuais. Com backup do código e da documentação, o efeito seria só um pequeno retrabalho de algumas hora.\n\n### Ação preventiva / Resposta ao risco\n\nExportar o código e prints do protótipo, manter backup da documentação e dar acesso de editor a mais de um membro.\n\n### Responsável pelo acompanhamento\n\nMarcos Gustavo (PO) e Kayky Gomes (Qualidade)",
+      "html_url": "https://github.com/uepb-es-projetos/TaskManager-Manha/issues/8",
+      "created_at": "2026-12-01T20:12:40Z",
+      "updated_at": "2026-12-01T20:12:40Z",
+      "user": {
+        "login": "mgustavodev"
+      },
+      "labels": []
+    },
     {
       "number": 7,
       "title": "[E5] Cenários de simulação insuficientes ou pouco variados",
