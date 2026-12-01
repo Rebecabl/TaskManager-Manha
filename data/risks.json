@@ -1,6 +1,19 @@
 {
   "repository": "uepb-es-projetos/TaskManager-Manha",
-  "updatedAt": "2026-12-01T03:49:41.370Z",
-  "total": 0,
-  "issues": []
+  "updatedAt": "2026-12-01T19:41:01.385Z",
+  "total": 1,
+  "issues": [
+    {
+      "number": 1,
+      "title": "[E5] Lógica de análise de habilidades imprecisa ou complexa",
+      "body": "### Equipe\n\nE5\n\n### Risco (O que pode dar errado)\n\nLógica de análise de habilidades (RF03) imprecisa ou complexa demais\n\n### Causa e consequência\n\nAinda não há regra definida de como cada decisão nas simulações vira uma habilidade. O relatório e as recomendações de carreira podem ficar incoerentes ou sem credibilidade.\n\n### Probabilidade (Chance de acontecer)\n\n70%\n\n### Impacto (Gravidade para o projeto)\n\nAlto\n\n### Justificativa da escolha\n\nA equipe nunca implementou uma lógica de análise de perfil (70%). Sem ela, o relatório e as recomendações, que são o núcleo do sistema, não funcionam (Alto).\n\n### Ação preventiva / Resposta ao risco\n\nDefinir logo no início uma tabela simples de decisão para habilidade (4 habilidades, como no protótipo) e testá-la com 2 ou 3 cenários antes de ampliar.\n\n### Responsável pelo acompanhamento\n\nAlef e Joel (Requisitos e UX)",
+      "html_url": "https://github.com/uepb-es-projetos/TaskManager-Manha/issues/1",
+      "created_at": "2026-12-01T19:40:45Z",
+      "updated_at": "2026-12-01T19:40:45Z",
+      "user": {
+        "login": "mgustavodev"
+      },
+      "labels": []
+    }
+  ]
 }
