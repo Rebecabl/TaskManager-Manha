@@ -1,8 +1,20 @@
 {
   "repository": "uepb-es-projetos/TaskManager-Manha",
-  "updatedAt": "2026-12-01T19:51:06.220Z",
-  "total": 2,
+  "updatedAt": "2026-12-01T19:55:46.039Z",
+  "total": 3,
   "issues": [
+    {
+      "number": 3,
+      "title": "[E5] Conciliação de prazos com a carga de outras disciplinas",
+      "body": "### Equipe\n\nE5\n\n### Risco (O que pode dar errado)\n\nAtraso nas entregas por conciliação de prazos com outras atividades acadêmicas\n\n### Causa e consequência\n\nA equipe tem 5 integrantes com atividades de outras disciplinas. Em semanas de provas e trabalhos, a disponibilidade pode cair e atrasar tarefas.\n\n### Probabilidade (Chance de acontecer)\n\n50%\n\n### Impacto (Gravidade para o projeto)\n\nModerado\n\n### Justificativa da escolha\n\nÉ comum a disponibilidade variar em períodos de avaliações. O atraso de uma tarefa gera retrabalho e reorganização, mas costuma ser recuperável com a redistribuição entre os integrante.\n\n### Ação preventiva / Resposta ao risco\n\nDividir as tarefas em partes pequenas, definir um responsável reserva para cada papel e fazer um check-in semanal.\n\n### Responsável pelo acompanhamento\n\nMarcos Gustavo (PO)",
+      "html_url": "https://github.com/uepb-es-projetos/TaskManager-Manha/issues/3",
+      "created_at": "2026-12-01T19:55:29Z",
+      "updated_at": "2026-12-01T19:55:29Z",
+      "user": {
+        "login": "mgustavodev"
+      },
+      "labels": []
+    },
     {
       "number": 2,
       "title": "[E5] Curva de aprendizado das tecnologias de back-end e banco de dados",
