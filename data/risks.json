@@ -1,8 +1,20 @@
 {
   "repository": "uepb-es-projetos/TaskManager-Manha",
-  "updatedAt": "2026-12-02T12:16:49.103Z",
-  "total": 14,
+  "updatedAt": "2026-12-02T12:21:53.397Z",
+  "total": 15,
   "issues": [
+    {
+      "number": 15,
+      "title": "Inconsistência na exibição do limite de vagas do plano para empresas",
+      "body": "### Equipe\n\nE2\n\n### Risco (O que pode dar errado)\n\n Inconsistência na exibição do limite de vagas do plano para empresas\n\n### Causa e consequência\n\n * Causa: Desalinhamento entre a contagem de vagas ativas calculada no backend e o indicativo exibido no painel da empresa após alterações ou encerramento de oportunidades.\n * Consequência: A empresa pode ver uma contagem divergente do limite do plano ou receber um aviso confuso ao tentar cadastrar uma nova vaga.\n\n\n### Probabilidade (Chance de acontecer)\n\n10%\n\n### Impacto (Gravidade para o projeto)\n\nBaixo\n\n### Justificativa da escolha\n\n * Justificativa da escolha: Embora seja uma funcionalidade de baixa prioridade (BL07 / RF07) ligada ao modelo freemium do Business Model Canvas, garante coerência visual e evita ruído no fluxo de publicação de vagas.\n\n\n### Ação preventiva / Resposta ao risco\n\n * Ação prevista: Calcular a quantidade de vagas ativas diretamente na regra de validação do backend ao criar/alterar uma vaga e exibir o mesmo contador retornado pela API na interface.\n\n\n### Responsável pelo acompanhamento\n\nDesenvolvedor Full Stack / Jhulia Medeiros ",
+      "html_url": "https://github.com/uepb-es-projetos/TaskManager-Manha/issues/15",
+      "created_at": "2026-12-02T12:21:36Z",
+      "updated_at": "2026-12-02T12:21:36Z",
+      "user": {
+        "login": "barbaracabral-16"
+      },
+      "labels": []
+    },
     {
       "number": 14,
       "title": "Falsos positivos ou falsos negativos no motor de análise de linguagem das vagas",
