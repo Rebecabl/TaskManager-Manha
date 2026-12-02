@@ -1,8 +1,20 @@
 {
   "repository": "uepb-es-projetos/TaskManager-Manha",
-  "updatedAt": "2026-12-02T12:25:49.720Z",
-  "total": 16,
+  "updatedAt": "2026-12-02T12:28:24.682Z",
+  "total": 17,
   "issues": [
+    {
+      "number": 17,
+      "title": "[E3]",
+      "body": "### Equipe\n\nE3\n\n### Risco (O que pode dar errado)\n\nTestes longos que geram frustração em usuários \n\n### Causa e consequência\n\nempresas criam labs extensos e que demandam muito da capacidade técnica do iniciante sem objetivo claro ou feedback progressivo, gerando a desistência dos usuários, experiencias negativas e prejudicando a reputação da plataforma\n\n### Probabilidade (Chance de acontecer)\n\n70%\n\n### Impacto (Gravidade para o projeto)\n\nAlto\n\n### Justificativa da escolha\n\na chance é grande pois é comum que empresas demandem currículos fora da curva para atividades ou processos seletivos e o risco é relevante pois a propagação de experiencias negativas na plataforma prejudica a reputação e o uso de novos usuários \n\n### Ação preventiva / Resposta ao risco\n\npadronizar o que será avaliado e garantir um retorno mínimo ao participante, estabelecendo termos de uso claros sobre o que for produzido no lab\n\n### Responsável pelo acompanhamento\n\nLuan (PO)",
+      "html_url": "https://github.com/uepb-es-projetos/TaskManager-Manha/issues/17",
+      "created_at": "2026-12-02T12:28:07Z",
+      "updated_at": "2026-12-02T12:28:07Z",
+      "user": {
+        "login": "ykekay"
+      },
+      "labels": []
+    },
     {
       "number": 16,
       "title": "Despadronização visual na renderização de tags de skills em telas menores (RNF02)",
