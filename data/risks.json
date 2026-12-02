@@ -1,8 +1,20 @@
 {
   "repository": "uepb-es-projetos/TaskManager-Manha",
-  "updatedAt": "2026-12-02T12:11:52.233Z",
-  "total": 13,
+  "updatedAt": "2026-12-02T12:16:49.103Z",
+  "total": 14,
   "issues": [
+    {
+      "number": 14,
+      "title": "Falsos positivos ou falsos negativos no motor de análise de linguagem das vagas",
+      "body": "### Equipe\n\nE2\n\n### Risco (O que pode dar errado)\n\nFalsos positivos ou falsos negativos no motor de análise de linguagem das vagas\n\n\n### Causa e consequência\n\n**Causa:** Limitações léxicas ou de contexto no algoritmo de parsing ao avaliar expressões idiomáticas, termos técnicos homônimos ou novas variações de linguagem excludente (capacitista, etarista ou codificada por gênero).\n**Consequência:** O sistema pode deixar passar descrições de vagas que afastam grupos sub-representados ou bloquear indevidamente termos técnicos legítimos, prejudicando a experiência do recrutador (RF02).\n\n\n### Probabilidade (Chance de acontecer)\n\n70%\n\n### Impacto (Gravidade para o projeto)\n\nModerado\n\n### Justificativa da escolha\n\nO desenviesamento do texto da vaga é um dos requisitos funcionais de prioridade Alta (RF02) e atua diretamente na prevenção do problema apontado na investigação documental (Seção 4.3).\n\n### Ação preventiva / Resposta ao risco\n\nConstruir um dicionário léxico curado focado no vocabulário real de vagas de tecnologia em português, acompanhar cada alerta de uma sugestão explicativa de substituição e manter o alerta como recomendação assistida antes da publicação.\n\n\n### Responsável pelo acompanhamento\n\nDesenvolvedor Frontend / Alessandro Viana ",
+      "html_url": "https://github.com/uepb-es-projetos/TaskManager-Manha/issues/14",
+      "created_at": "2026-12-02T12:16:33Z",
+      "updated_at": "2026-12-02T12:16:33Z",
+      "user": {
+        "login": "barbaracabral-16"
+      },
+      "labels": []
+    },
     {
       "number": 13,
       "title": "[E3]",
