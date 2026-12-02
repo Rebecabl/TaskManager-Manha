@@ -1,8 +1,20 @@
 {
   "repository": "uepb-es-projetos/TaskManager-Manha",
-  "updatedAt": "2026-12-02T12:28:24.682Z",
-  "total": 17,
+  "updatedAt": "2026-12-02T12:42:12.691Z",
+  "total": 18,
   "issues": [
+    {
+      "number": 18,
+      "title": "[E3]",
+      "body": "### Equipe\n\nE3\n\n### Risco (O que pode dar errado)\n\nExecução de scripts maliciosos enviados pelos candidatos durante os testes técnicos.\n\n### Causa e consequência\n\nFalta de isolamento ao rodar os códigos submetidos, podendo comprometer o servidor da plataforma ou vazar variáveis de ambiente.\n\n### Probabilidade (Chance de acontecer)\n\n30%\n\n### Impacto (Gravidade para o projeto)\n\nMuito Alto\n\n### Justificativa da escolha\n\nComo o sistema recebe código de usuários externos sem experiência, há risco real de envio acidental ou proposital de comandos perigosos, o que derrubaria ou invadiria o servidor principal\n\n### Ação preventiva / Resposta ao risco\n\nExecutar todos os códigos submetidos exclusivamente dentro de maquinas virtuais, sem acesso à rede interna ou a dados sensíveis.\n\n### Responsável pelo acompanhamento\n\nVilmar (Back-end)",
+      "html_url": "https://github.com/uepb-es-projetos/TaskManager-Manha/issues/18",
+      "created_at": "2026-12-02T12:41:55Z",
+      "updated_at": "2026-12-02T12:41:55Z",
+      "user": {
+        "login": "ykekay"
+      },
+      "labels": []
+    },
     {
       "number": 17,
       "title": "[E3]",
