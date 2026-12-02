@@ -1,8 +1,20 @@
 {
   "repository": "uepb-es-projetos/TaskManager-Manha",
-  "updatedAt": "2026-12-02T12:10:00.703Z",
-  "total": 12,
+  "updatedAt": "2026-12-02T12:11:52.233Z",
+  "total": 13,
   "issues": [
+    {
+      "number": 13,
+      "title": "[E3]",
+      "body": "### Equipe\n\nE3\n\n### Risco (O que pode dar errado)\n\nrisco de vazamento de dados pessoais das empresas e pessoas cadastradas\n\n### Causa e consequência\n\nfragilidade no sistema de criptografia e armazenamento de dados, violação da privacidade dos usuários\n\n### Probabilidade (Chance de acontecer)\n\n10%\n\n### Impacto (Gravidade para o projeto)\n\nMuito Alto\n\n### Justificativa da escolha\n\no risco foi considerado tendo em vista os dados sensíveis que estariam armazenados e a possibilidade de vazamento dessas informações dada a possíveis brechas no sistema, é uma chance baixa mas ainda existe e as consequências seriam relevantes  \n\n### Ação preventiva / Resposta ao risco\n\nmelhorar o sistema de armazenamento de dados, adicionando camadas de segurança e garantindo que mesmo que esses dados sejam vazados não sejam compreensíveis sem uma chave de acesso, utilizando criptografia   \n\n### Responsável pelo acompanhamento\n\nVilmar (Back-end)",
+      "html_url": "https://github.com/uepb-es-projetos/TaskManager-Manha/issues/13",
+      "created_at": "2026-12-02T12:11:37Z",
+      "updated_at": "2026-12-02T12:11:37Z",
+      "user": {
+        "login": "ykekay"
+      },
+      "labels": []
+    },
     {
       "number": 12,
       "title": "Quebra de anonimato",
