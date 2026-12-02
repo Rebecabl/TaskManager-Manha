@@ -1,8 +1,20 @@
 {
   "repository": "uepb-es-projetos/TaskManager-Manha",
-  "updatedAt": "2026-12-02T11:44:31.583Z",
-  "total": 10,
+  "updatedAt": "2026-12-02T11:54:33.490Z",
+  "total": 11,
   "issues": [
+    {
+      "number": 11,
+      "title": "Recomendações incorretas de candidatos",
+      "body": "### Equipe\n\nE2\n\n### Risco (O que pode dar errado)\n\nRecomendações incorretas de candidatos para as vagas disponíveis.\n\n### Causa e consequência\n\nFalhas na comparação entre as habilidades dos candidatos e os requisitos das vagas podem gerar resultados incorretos, deixando de recomendar profissionais qualificados ou indicando candidatos incompatíveis.\n\n### Probabilidade (Chance de acontecer)\n\n50%\n\n### Impacto (Gravidade para o projeto)\n\nAlto\n\n### Justificativa da escolha\n\nA implementação do mecanismo de compatibilidade pode apresentar dificuldades na definição dos critérios de comparação (50%). Essa funcionalidade é importante para conectar candidatos às oportunidades adequadas (Alto).\n\n### Ação preventiva / Resposta ao risco\n\nDefinir critérios claros de compatibilidade entre habilidades e requisitos das vagas e realizar testes com diferentes perfis profissionais.\n\n### Responsável pelo acompanhamento\n\nDesenvolvedor back-end / Davi Argemiro",
+      "html_url": "https://github.com/uepb-es-projetos/TaskManager-Manha/issues/11",
+      "created_at": "2026-12-02T11:54:17Z",
+      "updated_at": "2026-12-02T11:54:17Z",
+      "user": {
+        "login": "Rafa01B"
+      },
+      "labels": []
+    },
     {
       "number": 10,
       "title": "R1 – Exposição acidental de dados pessoais",
