@@ -1,8 +1,20 @@
 {
   "repository": "uepb-es-projetos/TaskManager-Manha",
-  "updatedAt": "2026-12-02T12:01:44.473Z",
-  "total": 11,
+  "updatedAt": "2026-12-02T12:10:00.703Z",
+  "total": 12,
   "issues": [
+    {
+      "number": 12,
+      "title": "Quebra de anonimato",
+      "body": "### Equipe\n\nE2\n\n### Risco (O que pode dar errado)\n\nQuebra de anonimato por inferência indireta em campos de texto livre (ex: descrição de experiências contendo nomes de empresas, projetos ou instituições identificáveis).\n\n\n### Causa e consequência\n\nEsse vazamanto pode acontecer nos campos de preenchimento de campos livres, tais quais como nomes, soft skills, etc. O candidato e/ou empresa podem preencher dados que indiquem dados sociodemográficos. A consequência disso é ferir o núcleo do projeto, cuja pretensão é eliminar esses viesses. \n\n### Probabilidade (Chance de acontecer)\n\n90%\n\n### Impacto (Gravidade para o projeto)\n\nMuito Alto\n\n### Justificativa da escolha\n\nOs erros de utilização pelo usuário devem ser considerados. No MVP não terá cruzamento de informações preenchidas (90%); Impacto muito alto porque fere diretamente o objetivo do projeto. \n\n### Ação preventiva / Resposta ao risco\n\nEstruturar o perfil prioritariamente por tags padronizadas de hard/soft skills e tempo de experiência, aplicando sanitização ou alertas de revisão nos campos descritivos antes da publicação.\n\n\n### Responsável pelo acompanhamento\n\nDesenvolvedor  Backend/ Rafaela ",
+      "html_url": "https://github.com/uepb-es-projetos/TaskManager-Manha/issues/12",
+      "created_at": "2026-12-02T12:09:44Z",
+      "updated_at": "2026-12-02T12:09:44Z",
+      "user": {
+        "login": "barbaracabral-16"
+      },
+      "labels": []
+    },
     {
       "number": 11,
       "title": "Recomendações incorretas de candidatos",
