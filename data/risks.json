@@ -1,6 +1,6 @@
 {
   "repository": "uepb-es-projetos/TaskManager-Manha",
-  "updatedAt": "2026-12-02T11:54:33.490Z",
+  "updatedAt": "2026-12-02T12:01:44.473Z",
   "total": 11,
   "issues": [
     {
@@ -18,10 +18,10 @@
     {
       "number": 10,
       "title": "R1 – Exposição acidental de dados pessoais",
-      "body": "### Equipe\n\nE2\n\n### Risco (O que pode dar errado)\n\nExposição acidental de dados pessoais dos candidatos durante a triagem.\n\n### Causa e consequência\n\nFalhas na implementação da ocultação de dados podem permitir que recrutadores visualizem informações como nome, foto, idade e endereço. Isso compromete a privacidade dos candidatos e o objetivo principal do recrutamento às cegas.\n\n### Probabilidade (Chance de acontecer)\n\n50%\n\n### Impacto (Gravidade para o projeto)\n\nMuito Alto\n\n### Justificativa da escolha\n\nA equipe pode encontrar dificuldades na implementação e validação da ocultação de dados (50%). A exposição dessas informações compromete diretamente a proposta central do Veil e a privacidade dos usuários (Muito Alto).\n\n### Ação preventiva / Resposta ao risco\n\nRealizar testes em todas as telas acessadas pelos recrutadores, verificando se os dados pessoais permanecem ocultos durante todo o processo de triagem.\n\n### Responsável pelo acompanhamento\n\nFront-end/ Alessandro Viana",
+      "body": "### Equipe\n\nE2\n\n### Risco (O que pode dar errado)\n\nExposição acidental de dados pessoais dos candidatos durante a triagem.\n\n### Causa e consequência\n\nFalhas na implementação da ocultação de dados podem permitir que recrutadores visualizem informações como nome, foto, idade e endereço. Isso compromete a privacidade dos candidatos e o objetivo principal do recrutamento às cegas.\n\n### Probabilidade (Chance de acontecer)\n\n50%\n\n### Impacto (Gravidade para o projeto)\n\nMuito Alto\n\n### Justificativa da escolha\n\nA equipe pode encontrar dificuldades na implementação e validação da ocultação de dados (50%). A exposição dessas informações compromete diretamente a proposta central do Veil e a privacidade dos usuários (Muito Alto).\n\n### Ação preventiva / Resposta ao risco\n\nRealizar testes em todas as telas acessadas pelos recrutadores, verificando se os dados pessoais permanecem ocultos durante todo o processo de triagem.\n\n### Responsável pelo acompanhamento\n\nQA/ Bárbara Cabral",
       "html_url": "https://github.com/uepb-es-projetos/TaskManager-Manha/issues/10",
       "created_at": "2026-12-02T11:44:15Z",
-      "updated_at": "2026-12-02T11:44:15Z",
+      "updated_at": "2026-12-02T12:01:29Z",
       "user": {
         "login": "Rafa01B"
       },
